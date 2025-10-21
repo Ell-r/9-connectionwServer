@@ -1,0 +1,45 @@
+.settings-modal-window{
+    display: flex;
+    position: fixed;
+    justify-content: end;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.22);
+    z-index: 20;
+}
+
+.settings-modal-content{
+    width: 530px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+.settings-header {
+    background: #f4f4f4;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.xmark-icon {
+    cursor: pointer;
+    font-size: 1.5em;
+    color: #757575;
+    margin-left: 13vw;
+    z-index: 999;
+}

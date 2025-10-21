@@ -1,0 +1,12 @@
+import axios from 'axios';
+import {API_URL, API_KEY} from "./apiConfig";
+
+
+const axiosInstance = axios.create({
+    baseURL: `${API_URL}`,
+    headers: {
+        "Content-Type": "application/json",
+    }
+});
+
+export default axiosInstance;
